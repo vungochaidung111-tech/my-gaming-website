@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY GAMING</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #0b0b14;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            padding: 22px 8%;
+            background: #151525;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: #a678ff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 110px 20px;
+            background: linear-gradient(135deg, #30115b, #10101c);
+        }
+
+        .hero h2 {
+            font-size: 40px;
+            color: #c5a4ff;
+        }
+
+        .hero p {
+            color: #ccccdd;
+        }
+
+        button {
+            padding: 14px 25px;
+            background: #8957ff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .games {
+            padding: 45px 8%;
+        }
+
+        .game-card {
+            display: inline-block;
+            background: #202034;
+            padding: 25px;
+            margin: 10px;
+            width: 220px;
+            border-radius: 12px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #888;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>MY GAMING</h1>
+
+        <nav>
+            <a href="#">Trang chủ</a>
+            <a href="#games">Games</a>
+            <a href="#about">Giới thiệu</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>WELCOME TO MY GAMING</h2>
+        <p>Khám phá thế giới gaming của riêng bạn.</p>
+        <button onclick="alert('Chào mừng đến với MY GAMING!')">
+            Khám phá ngay
+        </button>
+    </section>
+
+    <section class="games" id="games">
+        <h2>GAME NỔI BẬT</h2>
+
+        <div class="game-card">
+            <h3>Minecraft</h3>
+            <p>Thế giới sáng tạo vô hạn.</p>
+        </div>
+
+        <div class="game-card">
+            <h3>Chess</h3>
+            <p>Thử thách tư duy chiến thuật.</p>
+        </div>
+
+        <div class="game-card">
+            <h3>Coming Soon</h3>
+            <p>Nhiều trò chơi thú vị sắp xuất hiện.</p>
+        </div>
+    </section>
+
+    <section class="games" id="about">
+        <h2>VỀ MY GAMING</h2>
+        <p>Đây là website gaming đầu tiên do mình xây dựng.</p>
+    </section>
+
+    <footer>
+        © 2026 MY GAMING - All rights reserved.
+    </footer>
+
+</body>
+</html>
